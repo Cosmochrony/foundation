@@ -2,7 +2,7 @@
   "bib_key": "Beau2026m",
   "web_url": "https://cosmochrony.org/science/non-injective/foundation/",
   "main_tex": "tex/Foundation.tex",
-  "notes": "Version 2.7.3. The bibliography entry for O22 carries its version-1.19 title, 'Projection Locking of the Saturation Depth: A Discrete Admissibility Theorem under Born-Infeld Saturation' (formerly 'Shell-Alignment from Projection Locking'). No other change.",
+  "notes": "Version 2.7.4. In the paragraph on recursive non-injectivity, the two strata proposed by the programme (a pair level and a triplet level) are now stated as candidate strata: their readings as the lepton sector and as the colour sector are proposals, neither identification is established, and neither stratum is constructed. Previously only the colour identification carried this reserve. No other change.",
   "zenodo_id": 19616329,
   "doi": "10.5281/zenodo.19616329"
 }
