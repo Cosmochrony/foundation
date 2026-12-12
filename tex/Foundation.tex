@@ -39,7 +39,7 @@ as the Primitive of Physical Description}
 \small Independent Researcher\\
 \small \texttt{jerome.beau@cosmochrony.org}}
 
-\date{2026\\[2pt]\small Version 2.7.4}
+\date{2026\\[2pt]\small Version 2.8}
 
 \begin{document}
 
@@ -252,8 +252,9 @@ as the Primitive of Physical Description}
   Until a lemma supplies them, A2 is retained as a local axiom, and its ``generic'' formulation is kept.
   Establishing the lemma would replace A2 by a necessary consequence of ENI and require a re-audit of the
   downstream statements written under it.
-  The joint role of the four axioms is argued in Section~\ref{sec:primitive} and in the
-  companion papers~\cite{Beau2026l,Beau2026c}.
+  The joint role of the four axioms is argued in Section~\ref{sec:primitive}.
+  The companion papers do not argue it: \cite{Beau2026l} concerns information loss under non-injective projection,
+  and~\cite{Beau2026c} states the capacity axiom [A-cap] used in A3 and A4.
   \end{remark}
 
   \begin{remark}[Status of Born--Infeld in A3 and A4]
@@ -686,13 +687,18 @@ The admissibility filter is entirely in $\Pi_n$, not in $\Omega_n^{(c)}$.
       \end{enumerate}
 
     \paragraph{Level 4 — The admissibility filter $\Pi_n$.}
-      The projection $\Pi_n$ acts on $\Omega_n^{(c)}$ via the BI admissibility
-      constraint $A_n \leq c_{\mathrm{BI}}/\sqrt{\lambda_n}$ and the Gram--Schmidt
-      orthogonalisation~\cite{Beau2026a16,Beau2026a26}.
+      The projection $\Pi_n$ acts on $\Omega_n^{(c)}$ via the Gram--Schmidt
+      orthogonalisation~\cite{Beau2026a21} and an amplitude admissibility condition.
+      The per-mode form $A_n \leq c_{\mathrm{BI}}/\sqrt{\lambda_n}$ used in O22~\cite{Beau2026a26} is a hypothesis,
+      not a consequence of [A-cap]~\cite{Beau2026c}.
+      It presupposes an oscillatory second-order sector with frequency $\sqrt{\lambda_n}$, which~\cite{Beau2026c}
+      does not supply: under its first-order relaxation flow a mode of amplitude $A_n$ has rate $\lambda_n A_n$.
+      For a single mode with $\ell^2$-normalised eigenvector, the per-mode form is sufficient but not necessary for
+      [A-cap], which bounds the per-node rate of the whole superposition rather than each mode.
       It selects, from all directions in $\Omega_n^{(c)}$, those compatible with
       the admissibility constraints.
-      $\Pi_n$ encodes the laws revealed by the O-series — Born--Infeld bound,
-      candidate parity involution, projection locking — but does not define $\Omega_n^{(c)}$.
+      $\Pi_n$ encodes the capacity axiom [A-cap] and the results of the O-series --- candidate parity involution,
+      projection locking --- but does not define $\Omega_n^{(c)}$.
 
     \paragraph{Level 5 — The observable outcome $O_n$.}
       The observable state $O_n$ is the image of $\Pi_n$ applied to the admissible
@@ -778,10 +784,11 @@ space compatible with a four-dimensional effective geometry~\cite{Cosmochrony} w
 follow only from a spatial continuum limit, which is open.
 \item \emph{The discrete admissibility filter $\Pi_n$ would have to approach a
 differential constraint}.
-The capacity admissibility bound $A_n \leq c_{\mathrm{BI}}/\sqrt{\lambda_n}$
-would become, in such a limit, the capacity constraint on effective field
-configurations~\cite{Beau2026c}, whose Born--Infeld saturation candidate
-provides the effective Lagrangian description.
+The amplitude admissibility hypothesis $A_n \leq c_{\mathrm{BI}}/\sqrt{\lambda_n}$
+would have to become, in such a limit, a constraint on effective field configurations.
+Which continuum quantity inherits the discrete capacity bound is the open constitutive bridge
+of~\cite{Beau2026c}, where the Born--Infeld Lagrangian is a candidate whose selection is also open;
+neither supplies the effective Lagrangian description.
     \end{enumerate}
 
     If these three requirements were met, the continuum spacetime observable would not be a
@@ -1411,9 +1418,10 @@ the moment of resolution; this requirement presupposes the additional reading of
 
   \subsection{Two types of discreteness}
 
-    The Born--Infeld saturation condition — the saturation candidate for the
-    capacity bound of~\cite{Beau2026c} — operates on a continuous amplitude
-    function.
+    The saturation condition of O22~\cite{Beau2026a26}, $A(t) = c_{\mathrm{BI}}/\sqrt{\lambda(t)}$, operates on a
+    continuous amplitude function.
+    It is O22's model of saturation of the capacity bound of~\cite{Beau2026c}, whose own Born--Infeld candidate is a
+    continuum field Lagrangian, not an amplitude condition.
     Its saturation locus $\mathcal{L}_{\mathrm{BI}} \subset \mathbb{R}$ is
     generically a finite set of real numbers, which carry no information about shell
     structure~\cite{Beau2026a26}.
