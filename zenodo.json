@@ -2,7 +2,7 @@
   "bib_key": "Beau2026m",
   "web_url": "https://cosmochrony.org/science/non-injective/foundation/",
   "main_tex": "tex/Foundation.tex",
-  "notes": "Version 2.8. The companion papers are cited only for what they contain: the capacity axiom [A-cap] is a per-node rate bound and is not presented as arguing the joint role of the four axioms. The amplitude admissibility condition of the filter Pi_n is stated as a hypothesis: the per-mode form A_n <= c_BI/sqrt(lambda_n) used in O22 presupposes a second-order oscillatory sector that [A-cap] does not supply, and in such a sector it is sufficient but not necessary for [A-cap], which bounds the whole superposition. Pi_n is described as encoding [A-cap] and O-series results rather than revealed laws.",
+  "notes": "Version 2.8. The companion papers are cited only for what they contain: neither is presented as arguing the joint role of the four axioms; the Born-Infeld paper states the capacity axiom [A-cap], a per-node rate bound. The amplitude admissibility condition of the filter Pi_n is stated as a hypothesis: the per-mode form A_n <= c_BI/sqrt(lambda_n) used in O22 presupposes a second-order oscillatory sector that [A-cap] does not supply; in such a sector, for a single mode with l2-normalised eigenvector, it is sufficient but not necessary for [A-cap], which bounds the per-node rate of the whole superposition rather than each mode. Pi_n is described as encoding [A-cap] and O-series results rather than revealed laws, and the continuum inheritance of the bound and the saturation condition of O22 are stated as open or as O22's model.",
   "zenodo_id": 19616329,
   "doi": "10.5281/zenodo.19616329"
 }
